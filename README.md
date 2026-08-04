@@ -10,8 +10,6 @@ A Kotlin Multiplatform image manipulation library based on Android's Bitmap.
 
 [![License: MPL-2.0](https://img.shields.io/github/license/mihonapp/bitmap.kt?labelColor=27303D&color=0877d2)](/LICENSE)
 [![Discord server](https://img.shields.io/discord/1195734228319617024.svg?label=&labelColor=6A7EC2&color=7389D8&logo=discord&logoColor=FFFFFF)](https://discord.gg/mihon)
-[![Release](https://img.shields.io/maven-central/v/dev.mihon/bitmap-kt?label=Release&color=green)](https://central.sonatype.com/artifact/dev.mihon/bitmap-kt)
-[![Snapshot](https://img.shields.io/nexus/s/dev.mihon/bitmap-kt?server=https%3A%2F%2Fs01.oss.sonatype.org&label=Snapshot)](https://s01.oss.sonatype.org/content/repositories/snapshots/dev/mihon/bitmap-kt)
 
 <div align="left">
 
@@ -39,8 +37,8 @@ repositories {
 
 ### Repositories
 
-[![mihonapp/mihon - GitHub](https://github-readme-stats.vercel.app/api/pin/?username=mihonapp&repo=mihon&bg_color=161B22&text_color=c9d1d9&title_color=0877d2&icon_color=0877d2&border_radius=8&hide_border=true)](https://github.com/mihonapp/mihon/)
-[![mihonapp/website - GitHub](https://github-readme-stats.vercel.app/api/pin/?username=mihonapp&repo=website&bg_color=161B22&text_color=c9d1d9&title_color=0877d2&icon_color=0877d2&border_radius=8&hide_border=true)](https://github.com/mihonapp/website/)
+[![mihonapp/mihon - GitHub](https://github-stats-extended.vercel.app/api/pin/?username=mihonapp&repo=mihon&bg_color=161B22&text_color=c9d1d9&title_color=0877d2&icon_color=0877d2&border_radius=8&hide_border=true)](https://github.com/mihonapp/mihon/)
+[![mihonapp/website - GitHub](https://github-stats-extended.vercel.app/api/pin/?username=mihonapp&repo=website&bg_color=161B22&text_color=c9d1d9&title_color=0877d2&icon_color=0877d2&border_radius=8&hide_border=true)](https://github.com/mihonapp/website/)
 
 ### Credits
 
